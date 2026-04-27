@@ -105,14 +105,11 @@ function formatarSalario(valor: number) {
   })
 }
 </script>
-
 <template>
-
 
   <nav class="navbar navbar-expand-lg bg-body-tertiary w-100">
     <div class="container-fluid">
       <a class="navbar-brand fw-bold">SENAi</a>
-
       <div class="d-flex">
         <a class="nav-link me-3">Home</a>
         <a class="nav-link">Sobre</a>
@@ -128,8 +125,7 @@ function formatarSalario(valor: number) {
         <div v-if="erro" class="alert alert-danger">
           {{ erro }}
         </div>
-
-        <!-- FORMULÁRIO -->
+        
         <form @submit.prevent="salvaFuncionario">
 
           <div class="mb-3">
@@ -197,7 +193,6 @@ function formatarSalario(valor: number) {
                   class="btn btn-warning btn-sm"
                   @click="editarFuncionario(index)"
                 >
-                  ✏️
                 </button>
               </td>
             </tr>
